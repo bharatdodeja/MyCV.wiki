@@ -1,4 +1,4 @@
-## TODO v1.0
+### TODO v1.0
 - [X] MVP with repository as architectural pattern
 - [X] LifecycleObserver from [Android Architecture Components](https://developer.android.com/topic/libraries/architecture/) for making Presenter lifecycle aware
 - [X] Reactive programming using Rx
@@ -17,7 +17,7 @@
 - [X] Design architecture diagram for README
 - [ ] Write blog post explaining the architecture and tools used
 
-## TODO v2.0
+### TODO v2.0
 - [ ] MVVM with LiveData, ViewModel and DataBinding
 - [ ] ORM to support offline using [Room](https://developer.android.com/topic/libraries/architecture/room)
 - [ ] Replace Dagger with [Koin](https://insert-koin.io/) as dependency injection framework
