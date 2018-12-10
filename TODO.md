@@ -3,22 +3,24 @@
 - [X] LifecycleObserver from [Android Architecture Components](https://developer.android.com/topic/libraries/architecture/) for making Presenter lifecycle aware
 - [X] Reactive programming using Rx
 - [X] User conventional way to inject dependencies into Activity
-- [ ] Replace dependency injection framework with [Dagger 2](https://google.github.io/dagger/)
 - [X] [Retrofit 2](https://github.com/square/retrofit) for networking with [OkHttp](https://github.com/square/okhttp) as client
-- [ ] UI Tests using [Espresso](https://developer.android.com/training/testing/espresso/) and [Robot pattern](https://gist.github.com/bharatdodeja/ac001b6a24028bde56943ee40cab7dbd)
-- [ ] Capture UI Test [Screenshots](https://developer.android.com/reference/android/support/test/runner/screenshot/Screenshot) using [Android Testing Support Library](https://android.github.io/android-test/)
-- [ ] Stubbed data for UI tests using [MockWebServer](https://github.com/square/okhttp/tree/master/mockwebserver)
+- [X] UI Tests using [Espresso](https://developer.android.com/training/testing/espresso/) and [Robot pattern](https://gist.github.com/bharatdodeja/ac001b6a24028bde56943ee40cab7dbd)
+- [X] Capture UI Test [Screenshots](https://developer.android.com/reference/android/support/test/runner/screenshot/Screenshot) using [Android Testing Support Library](https://android.github.io/android-test/)
+- [X] Fake data source for easy UI testing
 - [X] Unit test presenters and repositories using [AndroidJUnitRunner](https://developer.android.com/training/testing/junit-runner)
 - [X] Mocking using [Mockito 2](https://github.com/mockito/mockito)
 - [X] Use [JSON Resume](https://jsonresume.org) for showing JSON-based resumes
 - [ ] CI/CD using [CircleCI](https://circleci.com/)
-- [ ] Install [Git hooks](https://www.atlassian.com/git/tutorials/git-hooks)
-- [ ] Add open source license
+- [X] Add open source license
 - [X] Design architecture diagram for README
-- [ ] Write blog post explaining the architecture and tools used
 
 ### TODO v2.0
 - [ ] MVVM with LiveData, ViewModel and DataBinding
 - [ ] ORM to support offline using [Room](https://developer.android.com/topic/libraries/architecture/room)
+- [ ] Stubbed data for UI tests using [MockWebServer](https://github.com/square/okhttp/tree/master/mockwebserver)
 - [ ] Replace Dagger with [Koin](https://insert-koin.io/) as dependency injection framework
-- [ ] Replace [AndroidJUnitRunner](https://developer.android.com/training/testing/junit-runner) with [JUnit4 rules with AndroidX Test](https://developer.android.com/training/testing/junit-rules)
+- [ ] Replace [AndroidJUnitRunner](https://developer.android.com/training/testing/junit-runner) with [JUnit4 rules 
+with AndroidX Test](https://developer.android.com/training/testing/junit-rules)
+- [ ] Replace dependency injection framework with [Dagger 2](https://google.github.io/dagger/)
+- [ ] Install [Git hooks](https://www.atlassian.com/git/tutorials/git-hooks)
+- [ ] Write blog post explaining the architecture and tools used
