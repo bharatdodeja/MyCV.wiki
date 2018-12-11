@@ -1,7 +1,9 @@
-# MyCV
+# MyCV 
 [![Build Status](https://img.shields.io/badge/build-passing-brightgreen.svg)](https://travis-ci.org/bharatdodeja/MyCV)
 [![Code Coverage](https://img.shields.io/badge/codecov-100%25-brightgreen.svg)](https://codecov.io/gh/bharatdodeja/MyCV/)
 [![Kotlin version badge](https://img.shields.io/badge/kotlin-v1.3.11-blue.svg)](http://kotlinlang.org/)
+
+A native Android app written entirely in Kotlin to showcase a Curriculum Vitae :page_facing_up:
 
 ## Architecture Diagram
 <img src="https://github.com/bharatdodeja/MyCV/blob/master/MyCV%20Architecture%20Diagram.jpg" alt="Architecture Diagram"/>
@@ -25,13 +27,10 @@ Reactive Extensions makes asynchronous programming easy with observable streams 
 
 ### Mocking
 - Mocking of final classes and methods of Kotlin using mockito extension [mock-maker-inline](https://github.com/mockito/mockito/wiki/What%27s-new-in-Mockito-2#mock-the-unmockable-opt-in-mocking-of-final-classesmethods)
+- Fake data source implementation using stubbed data for easy UI testing.
 
 ### UI Tests (Espresso + Robot Pattern) 
 - [Espresso](https://developer.android.com/training/testing/espresso/) tests for testing UI using [Robot Pattern](https://gist.github.com/bharatdodeja/ac001b6a24028bde56943ee40cab7dbd) and Kotlin DSL
-
-## Prerequisites
-- It needs keystore.properties file, which is not published on git, to build the project. It contains base URL for the API.
-
 
 ### TODO v1.0
 - [X] MVP with repository as architectural pattern
@@ -63,16 +62,27 @@ with AndroidX Test](https://developer.android.com/training/testing/junit-rules)
 
 
 
-### License
+### LICENSE
 
 ```
 MIT License
 
 Copyright (c) 2018 Bharat Dodeja
 
-Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+Permission is hereby granted, free of charge, to any person obtaining a copy of 
+this software and associated documentation files (the "Software"), to deal in the 
+Software without restriction, including without limitation the rights to use, copy, 
+modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, 
+and to permit persons to whom the Software is furnished to do so, subject to 
+the following conditions:
 
-The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+The above copyright notice and this permission notice shall be included in 
+all copies or substantial portions of the Software.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, 
+INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR 
+PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE 
+LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, 
+TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR 
+THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ```
